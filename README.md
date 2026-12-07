@@ -361,7 +361,7 @@ im Code weiter verfeinern.
 
 Prüf-Tools (`tools/`), Report-Prüfsummen, Kollision als GLB, der Exit-Code-sichere Aufruf, die
 Bremsscheiben-Schlitze und die eng eingepasste Vorschau gehen auf Ideen aus
-[zickzackpro/3d.gen2](https://github.com/zickzackpro/3d.gen2) zurück und wurden für diese Pipeline neu
+[zickzackpro/3d.gen2](https://github.com/rWin-exe/3d.gen2) zurück und wurden für diese Pipeline neu
 geschrieben.
 
 ## Lizenz
